@@ -1,0 +1,3 @@
+# Diagnostic packages contain personal data - never commit them
+Support_*/
+Support_*.zip
