@@ -131,6 +131,16 @@ The package contains personal data (user names, IP/MAC addresses, group membersh
 └─ README.de.md              # German
 ```
 
+## How this was built
+
+Most of the script was written with the help of AI assistants. I defined the requirements, tested the result and reviewed parts of the code.
+
+- **Tested by hand:** Windows 11
+- **Automated tests:** none yet
+- **Not tested:** production use
+
+The ZIP file contains details about the PC, the user and the network. Check it before you share it with others or with an AI service.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

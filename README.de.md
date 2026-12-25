@@ -134,6 +134,16 @@ Das Paket enthält personenbezogene Daten (Benutzernamen, IP-/MAC-Adressen, Grup
 └─ README.de.md              # Deutsch
 ```
 
+## Entstehung
+
+Der Großteil des Skripts ist mit Hilfe von KI-Assistenten entstanden. Von mir stammen die Anforderungen. Außerdem habe ich das Ergebnis getestet und Teile des Codes geprüft.
+
+- **Von Hand getestet:** Windows 11
+- **Automatische Tests:** noch keine
+- **Nicht getestet:** produktiver Einsatz
+
+Die ZIP-Datei enthält Angaben zu PC, Benutzer und Netzwerk. Bitte prüfen, bevor sie an andere oder an einen KI-Dienst weitergegeben wird.
+
 ## Lizenz
 
 MIT – siehe [LICENSE](LICENSE).
